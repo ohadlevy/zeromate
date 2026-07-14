@@ -1,0 +1,31 @@
+# Secrets — never commit (see docs/12-security.md)
+secrets.yaml
+**/secrets.yaml
+.env
+.env.*
+
+# Editor / OS junk
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.code-workspace
+
+# ESPHome / PlatformIO build artifacts
+.esphome/
+.pio/
+.pioenvs/
+.piolibdeps/
+**/__pycache__/
+*.pyc
+.Python
+
+# Local logs and captured ride data
+*.log
+logs/
+data/
+*.csv
+!docs/**
